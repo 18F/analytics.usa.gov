@@ -161,7 +161,7 @@ function Footer({ siteDomain }) {
               </p>
               <p className="usa-identifier__identity-disclaimer">
                 Powered by the{" "}
-                <a href="https://www.gsa.gov" className="usa-link--external">
+                <a href="https://www.gsa.gov" className="usa-link">
                   U.S. General Services Administration
                 </a>
               </p>
