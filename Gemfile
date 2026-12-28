@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby '3.3.6'
+ruby '3.3.14'
 
 gem 'jekyll', '~> 4.3.3'
 gem 'kramdown-parser-gfm'

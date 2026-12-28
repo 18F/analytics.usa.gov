@@ -160,11 +160,10 @@ function Footer({ siteDomain }) {
                 analytics.usa.gov
               </p>
               <p className="usa-identifier__identity-disclaimer">
-                Analytics.usa.gov is a product of GSA&apos;s{" "}
-                <a href="https://digital.gov/guides/dap/">
-                  Digital Analytics Program
+                Powered by the{" "}
+                <a href="https://www.gsa.gov" className="usa-link">
+                  U.S. General Services Administration
                 </a>
-                .
               </p>
             </section>
           </div>
