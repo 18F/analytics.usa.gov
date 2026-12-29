@@ -31,7 +31,7 @@ function PageHelpfulSurveyScore({ dataURL }) {
 
     try {
       data = await DataLoader.loadJSON(jsonURL);
-    } catch (e) {
+    } catch {
       data = { data: [], totals: {} };
     }
 

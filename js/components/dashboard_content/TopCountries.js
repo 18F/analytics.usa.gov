@@ -70,7 +70,7 @@ function TopCountries({ dataHrefBase, refreshSeconds }) {
       data = await DataLoader.loadJSON(
         `${dataHrefBase}/${currentFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       data = { data: [], totals: {} };
     }
     await buildCountriesChartForData(data);

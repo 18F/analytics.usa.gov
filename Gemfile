@@ -1,8 +1,8 @@
 source "https://rubygems.org"
 
-ruby '3.3.6'
+ruby '3.3.14'
 
-gem 'jekyll', '~> 4.3.3'
+gem 'jekyll', '~> 4.4.0'
 gem 'kramdown-parser-gfm'
 gem 'sass', '~> 3.7.4'
 # This is a sass dependency which has a security issue. This can be removed
@@ -13,6 +13,6 @@ gem 'newrelic_rpm', '~> 9.7', '>= 9.7.1'
 
 group :jekyll_plugins do
     gem 'jekyll-datapage-generator'
-    gem 'jekyll-redirect-from'
+    gem 'jekyll-redirect-from', '>= 0.17.0'
     gem 'jekyll-sitemap'
 end
