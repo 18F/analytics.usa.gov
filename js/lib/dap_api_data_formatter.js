@@ -50,7 +50,6 @@ class DapApiDataFormatter {
         };
       },
     );
-    /* eslint-disable no-unused-vars */
   }
 }
 

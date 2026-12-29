@@ -112,7 +112,7 @@ function formatFile(filepath) {
   try {
     const url = new URL(filepath);
     return url.pathname;
-  } catch (e) {
+  } catch {
     return filepath;
   }
 }

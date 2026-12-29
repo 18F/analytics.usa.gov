@@ -70,7 +70,7 @@ function TopPages({ dataHrefBase, numberOfListingsToDisplay, refreshSeconds }) {
       data = await DataLoader.loadJSON(
         `${dataHrefBase}/${currentFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       data = { data: [] };
     }
 
@@ -205,9 +205,7 @@ function TopPages({ dataHrefBase, numberOfListingsToDisplay, refreshSeconds }) {
       </p>
       <div className="grid-row">
         <div className="display-flex card:grid-col-12 mobile-lg:grid-col-fill card:flex-justify-center mobile-lg:flex-justify-start card:padding-bottom-05 mobile-lg:padding-bottom-0">
-          <a href="/visualizations" aria-label="/visualizations">
-            Visualize the data
-          </a>
+          <a href="/visualizations">Visualize the data</a>
         </div>
       </div>
       <div className="grid-row">

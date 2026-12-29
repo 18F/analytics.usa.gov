@@ -95,7 +95,7 @@ function TopPagesCircleGraph({ dataHrefBase }) {
       report = await DataLoader.loadJSON(
         `${dataHrefBase}/${currentReportNameFilter[1]}-${currentReportPeriodFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       report = { data: [] };
     }
 
