@@ -107,9 +107,8 @@ function _delayFormSubmit(formComponent, delayMilliseconds) {
    * quickly (because it's a bot), then sendFeedback is a no-op
    */
   const originalSendFeedbackFunction = formComponent.sendFeedback;
-  /* eslint-disable no-empty */
+
   formComponent.sendFeedback = () => {};
-  /* eslint-enable no-empty */
 
   setTimeout(() => {
     formComponent.sendFeedback = originalSendFeedbackFunction;

@@ -50,7 +50,7 @@ function OperatingSystemsChart({ dataHrefBase }) {
       osData = await DataLoader.loadJSON(
         `${dataHrefBase}/os-${currentFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       osData = { data: [], totals: {} };
     }
     await buildOsChartForData(osData);
@@ -59,7 +59,7 @@ function OperatingSystemsChart({ dataHrefBase }) {
       windowsData = await DataLoader.loadJSON(
         `${dataHrefBase}/windows-${currentFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       windowsData = { data: [], totals: {} };
     }
     await buildWindowsChartForData(windowsData);

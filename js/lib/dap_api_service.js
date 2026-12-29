@@ -83,7 +83,7 @@ class DapApiService {
     let fullJsonArray = [];
 
     let page = 1;
-    /* eslint-disable no-constant-condition */
+
     while (true) {
       const jsonArrayPage = await this.#getPage(URL, page);
       fullJsonArray = fullJsonArray.concat(jsonArrayPage);
@@ -93,7 +93,6 @@ class DapApiService {
       }
       page++;
     }
-    /* eslint-enable no-constant-condition */
   }
 
   async #getPage(baseURL, page) {

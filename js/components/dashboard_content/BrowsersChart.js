@@ -46,7 +46,7 @@ function BrowsersChart({ dataHrefBase }) {
       data = await DataLoader.loadJSON(
         `${dataHrefBase}/${currentFilter[1]}.json`,
       );
-    } catch (e) {
+    } catch {
       data = { data: [] };
     }
 
